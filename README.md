@@ -1,4 +1,4 @@
-# XGIMI H2 — Russian firmware 1.18.55 (build C38)
+# XGIMI H2 — Russian firmware 1.18.55 (build C51)
 
 Unofficial, community-made **Russian-localized firmware for the XGIMI H2 projector** (MStar SoC,
 Android 6.0 / API 23, build `aosp_synsepalum_YN-userdebug`).
@@ -13,7 +13,7 @@ installed by hand.
 
 ## 📥 Download
 
-**[Download the firmware image (≈ 1 GB)](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases/download/v1.18.55-c34/GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin)**
+**[Download the firmware image (≈ 1 GB)](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases/download/v1.18.55-c51/GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin)**
 
 - All releases: [Releases](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases)
 - The file is `GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin` — no other `.bin` may be on the USB drive
@@ -100,7 +100,7 @@ the hard rules of this image (what must never be touched, image size limits, kno
 - [docs/build.md](docs/build.md) — how the image is assembled (debugfs, packing, size limits)
 - [docs/overlay.md](docs/overlay.md) — how the translations are applied without touching APKs (RRO)
 - [docs/pitfalls.md](docs/pitfalls.md) — mistakes that cost hours; read before changing anything
-- [CHANGELOG.md](CHANGELOG.md) — build history C1 → C38
+- [CHANGELOG.md](CHANGELOG.md) — build history C1 → C51
 
 ## Credits & legal
 

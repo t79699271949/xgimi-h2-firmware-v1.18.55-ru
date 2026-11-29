@@ -1,4 +1,4 @@
-# XGIMI H2 — русская прошивка 1.18.55 (сборка C38)
+# XGIMI H2 — русская прошивка 1.18.55 (сборка C51)
 
 Неофициальная, сделанная сообществом **русифицированная прошивка для проектора XGIMI H2** (SoC MStar,
 Android 6.0 / API 23, сборка `aosp_synsepalum_YN-userdebug`).
@@ -13,7 +13,7 @@ Android 6.0 / API 23, сборка `aosp_synsepalum_YN-userdebug`).
 
 ## 📥 Скачать прошивку
 
-**[Скачать файл прошивки (≈ 1 ГБ)](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases/download/v1.18.55-c34/GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin)**
+**[Скачать файл прошивки (≈ 1 ГБ)](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases/download/v1.18.55-c51/GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin)**
 
 - Все релизы: [Releases](https://github.com/t79699271949/xgimi-h2-firmware-v1.18.55-ru/releases)
 - Файл называется `GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin` — других `.bin` на флешке быть не должно
@@ -100,7 +100,7 @@ different systems» и перепрошивка между регионами п
 - [docs/build.md](docs/build.md) — как собирается образ (debugfs, упаковка, лимиты размера)
 - [docs/overlay.md](docs/overlay.md) — как применяются переводы без правки APK (RRO)
 - [docs/pitfalls.md](docs/pitfalls.md) — ошибки, которые стоили часов; прочитать до любых изменений
-- [CHANGELOG.md](CHANGELOG.md) — история сборок C1 → C38
+- [CHANGELOG.md](CHANGELOG.md) — история сборок C1 → C51
 
 ## Авторы и правовой статус
 

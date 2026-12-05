@@ -1,7 +1,8 @@
-# XGIMI H2 — Russian firmware 1.18.55 (build C71)
+# XGIMI H2 — Russian firmware 1.18.55 (build C72)
 # Verify downloads with:  Get-FileHash <file> -Algorithm SHA256   (PowerShell)
 # or:                    sha256sum <file>                         (Linux/macOS)
 
+5f888a1f58b51057397f3ce5a86098e3440417aafbac83e070b68ec3c179b5f8  GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin   (1067913248 bytes)   C72
 ddcc4ffe77779b505c323f0b1bf2f9b3a1b238caadc7520142600b0032e9a132  GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin   (1067925536 bytes)   C71
 285c7e4f1b1490214a7565ea0a119f49c30309566fe29ed84b86f16435977422  GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin   (1065377824 bytes)   C70
 5e4c70d33a5a5134bd7fa8807245778e13890357350b384cf32a1f4b71d057f1  GIMI_XHAD01_XHC05_MAXIM_YN_WMP.bin   (1066561568 bytes)   C51
